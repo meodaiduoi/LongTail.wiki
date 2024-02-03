@@ -8,18 +8,17 @@
 
 **Bước 2: Cài đặt Pollymc (minecraft launcher)**
 
-1. Truy cập vào trang web [https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe](https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe) để tải xuống file cài đặt Pollymc.
-2. Chạy file cài đặt và làm theo hướng dẫn trên màn hình để hoàn tất quá trình cài đặt.
+- Truy cập vào trang web [https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe](https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe) để tải xuống file cài đặt Pollymc.
+- Chạy file cài đặt và làm theo hướng dẫn trên màn hình để hoàn tất quá trình cài đặt.
 
 **Bước 3: Tải modpack (mrpack-modrith) và cài đặt**
 
-1. Truy cập vào trang web <đã xoá URL không hợp lệ> để tải xuống modpack "mrpack-modrith".
-2. Chọn phiên bản modpack phù hợp với phiên bản Minecraft bạn muốn chơi.
-3. Nhấp vào nút "Download" để tải xuống file modpack.
-4. Mở Pollymc, nhấp vào nút "Thêm phiên bản".
-5. Chọn "Nhập từ tệp" và chọn file modpack bạn vừa tải xuống.
-6. Nhấp vào nút "Thêm" để cài đặt modpack.
-7. Sau khi cài đặt hoàn tất, bạn có thể khởi động modpack và bắt đầu chơi Minecraft với mod.
+- Truy cập vào trang web <đã xoá URL không hợp lệ> để tải xuống modpack "mrpack-modrith".
+- Chọn phiên bản modpack phù hợp với phiên bản Minecraft bạn muốn chơi.
+- Nhấp vào nút "Download" để tải xuống file modpack.
+- Mở Pollymc, nhấp vào nút "Thêm phiên bản".
+
+Sau khi cài đặt hoàn tất, bạn có thể khởi động modpack và bắt đầu chơi Minecraft với mod.
 
 **Lưu ý:**
 
