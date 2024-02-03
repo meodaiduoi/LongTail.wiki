@@ -8,7 +8,7 @@
 
 **Bước 2: Cài đặt Pollymc (minecraft launcher)**
 
-- Truy cập vào trang web [https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe](https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe) để tải xuống file cài đặt Pollymc.
+- Để tải xuống file cài đặt Pollymc [Nhấn đây](https://github.com/fn2006/PollyMC/releases/download/8.0/PollyMC-Windows-MinGW-w64-Setup-8.0.exe) hoặc [tự lựa chọn phiên bản của bạn](https://github.com/fn2006/PollyMC/releases)
 - Chạy file cài đặt và làm theo hướng dẫn trên màn hình để hoàn tất quá trình cài đặt.
 
 **Bước 3: Tải modpack (mrpack-modrith) và cài đặt**
