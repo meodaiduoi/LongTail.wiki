@@ -1,0 +1,366 @@
+- [BetterTrims](https://bawnorton.com) [2.1.0] by Bawnorton
+- [Villager Names](https://serilum.com/mod/villager-names) [7.3] by Rick South
+- [Shulker Box Tooltip](https://minecraft.curseforge.com/projects/shulkerboxtooltip) [4.0.4+1.20.1] by MisterPeModder
+- [Terralith](https://www.stardustlabs.net/) [2.4.11] by Stardust Labs
+- [The Lost Castle](https://www.curseforge.com/minecraft/mc-mods/the-lost-castle-fabric) [1.0.1] by Jack Bagel, GilVoisard
+- [Ocean's Delight](https://github.com/Scouter456/Oceans_Delight) [fabric-1.0.2-1.20] by Scouter
+- [Bookshelf](https://www.curseforge.com/minecraft/mc-mods/bookshelf) [20.1.8] by Darkhax
+- AntiXray [1.3.1] by Drex
+- [Create Ore Excavation](https://fabricmc.net/) [1.4.3] by tom5454
+- [Joy of Painting](https://ercanserteli.com/joy-of-painting/) [NONE] by xerca
+- [Fabric Language Kotlin](https://minecraft.curseforge.com/projects/fabric-language-kotlin) [1.10.17+kotlin.1.9.22] by FabricMC
+- Handcrafted [3.0.5] by Alex Nijjar, Kekie6
+- [Clear Despawn](https://www.curseforge.com/minecraft/mc-mods/clear-despawn-fabric) [1.1.15] by StrikerRocker
+- [Shoulder Surfing Reloaded](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded) [2.8.1] by Sabar, Exopandora
+- EmoteTweaks [4.0.2.27] by RyanV, Wolfie
+- Elytra Slot [6.3.0+1.20.1] by Illusive Soulworks
+- [XP Storage](https://modrinth.com/mod/xp-storage) [1.5.5+1.20.1] by Pardys
+- [Lithium](https://jellysquid.me/projects/) [0.11.2] by JellySquid, 2No2Name
+- [AppleSkin](https://minecraft.curseforge.com/projects/appleskin) [2.5.1+mc1.20] by squeek502
+- [Puzzles Lib](https://github.com/Fuzss/puzzleslib) [8.1.13] by Fuzs
+- [Cloth Config v11](https://minecraft.curseforge.com/projects/cloth-config) [11.1.118] by shedaniel
+- [Do a Barrel Roll](https://enjarai.dev) [3.3.7+1.20] by enjarai
+- [Better Lily Pads](https://www.curseforge.com/minecraft/mc-mods/better-lily-pads) [1.20-1.3.2] by Mehvahdjukaar
+- Comforts [6.3.4+1.20.1] by Illusive Soulworks
+- [Reese's Sodium Options](https://github.com/FlashyReese/reeses-sodium-options) [1.6.5+mc1.20.1-build.95] by FlashyReese
+- Towers of the Wild: Additions [1.3] by Aurelj
+- [Diagonal Fences](https://github.com/Fuzss/diagonalfences) [8.1.3] by Fuzs, XFactHD
+- [Balm](https://mods.twelveiterations.com/) [7.2.1] by BlayTheNinth
+- [True Ending: Ender Dragon Overhaul](https://modrinth.com/datapack/true-ending) [1-v1.1.0a] by limesplatus
+- [Goblin Traders](https://mrcrayfish.com/mods/goblintraders) [1.9.3] by MrCrayfish
+- Create: Steam 'n' Rails [1.5.1+fabric-mc1.20.1] by The Railways Team
+- [YUNG's Better Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds-fabric) [1.20-Fabric-4.0.3] by YUNGNICKYOUNG, Acarii
+- CoroUtil [1.20.1-1.3.5] by Corosus
+- [EntityCulling-Fabric](https://github.com/tr7zw/EntityCulling-Fabric) [1.6.2-mc1.20.1] by tr7zw
+- [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) [1.2.8+1.20.4] by RK_01
+- HopoBetterRuinedPortals [1.3.7] by Hoponopono
+- [More Bee info ](https://www.curseforge.com/minecraft/mc-mods/morebeeinfo) [1.1.2] by anvian
+- [Experienced Crops](https://modrinth.com/mod/experienced_crops) [1.20.1-1.1.0] by Ordana
+- [Universal Bone Meal](https://github.com/Fuzss/universalbonemeal-forge) [8.0.1] by Fuzs
+- [FeyTweaks](https://modrinth.com/mod/feytweaks) [1.20-1.2.7] by Feytox
+- [Roughly Searchable](https://stuintech.com/minecraft) [2.6.0+1.20.1] by Stuin
+- Hellion's Sniffer+ [0.2.0] by HellionGames
+- [SuperBetterGrass](https://curseforge.com/minecraft/mc-mods/super-better-grass) [1.5.2+1.20.1] by dima_dencep, LambdAurora
+- [Simply Swords](https://www.curseforge.com/minecraft/mc-mods/simply-swords) [1.51.5-1.20.1] by Sweenus, Konsyliarz42 (Art)
+- [Better Trees](https://modrinth.com/datapack/better-trees) [1.7] by EMD0123
+- [Item Borders](https://anthonyhilyard.com/) [1.2.0] by Grend
+- [YUNG's Bridges](https://www.curseforge.com/minecraft/mc-mods/yungs-bridges-fabric) [1.20-Fabric-4.0.3] by YUNGNICKYOUNG
+- [Mixin Conflict Helper](https://isxander.dev) [1.2.0] by isXander
+- Woof [4.0.2+1.20.1] by mineblock11
+- [Debugify](https://isxander.dev) [1.20.1+2.0] by isXander
+- [Head Index](https://www.curseforge.com/minecraft/mc-mods/head-index) [1.1.3] by Potatoboy9999
+- [XP Storage - Trinkets](https://modrinth.com/mod/xp-storage-trinkets) [1.0+1.20.1] by Pardys
+- [Farmer's Delight](https://github.com/newhoryzon/farmers-delight-fabric/) [1.20.1-1.4.3] by Zifiv, vectorwing, StevenPlayzz, dopadream, orlouge, BarchamMal, AwesomeDude091
+- [Kambrik](https://www.curseforge.com/minecraft/mc-mods/kambrik) [6.1.1+1.20.1] by Ejektaflex
+- [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass) [1.20.1-2.2.3-fabric] by ChaosTheDude
+- [Swampier Swamps](https://www.curseforge.com/minecraft/mc-mods/swampier-swamps) [1.20-4.0.0] by andrew0030
+- [Hearth & Home](https://www.curseforge.com/minecraft/mc-mods/hearth-and-home) [1.20.1-2.0.1] by Starfish Studios
+- [HorseBuff](https://modrinth.com/mod/horsebuff) [2.1.2] by CodeF53#0241
+- Aquamirae [6] by Obscuria
+- [Additional Structures](https://www.curseforge.com/minecraft/mc-mods/additional-structures-fabric) [4.2.1] by XxRexRaptorxX
+- [Bigger Better End Cities](https://fabricmc.net/) [1.20.1-1.0.4] by architects
+- [Cardinal Components API](https://www.curseforge.com/minecraft/mc-mods/cardinal-components) [5.2.2] by UpcraftLP, Pyrofab
+- [Dave's Potioneering](https://fabricmc.net/) [fabric-1.20.1-1] by Tfarcenim
+- [Promenade](https://dawnteammc.github.io/promenade) [4.1.1] by Hugman
+- Krypton [0.2.3] by tuxed
+- [Armor Statues](https://github.com/Fuzss/armorstatues) [8.0.5] by Fuzs
+- [Fabric API](https://fabricmc.net) [0.91.0+1.20.1] by FabricMC
+- Cosmetic Armor [1.6.0] by Apace
+- [Creeper Healing](https://github.com/ArkoSammy12) [0.1.8-1.20.1+] by ArkoSammy12
+- [FleshZ](https://www.curseforge.com/minecraft/mc-mods/fleshz) [1.5.1] by Globox_Z
+- [Crafting Tweaks](https://mods.twelveiterations.com/mc/craftingtweaks) [18.2.2] by BlayTheNinth
+- ServerCore [1.3.9+1.20.1] by Wesley1808
+- clientcrafting Mod [1.20.1-1.7] by 
+- [Better Third Person](https://injected.coffee/) [1.9.0] by Socolio, DreenDex
+- [YUNG's Better Witch Huts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-witch-huts-fabric) [1.20-Fabric-3.0.3] by YUNGNICKYOUNG, Acarii
+- [Iris](https://github.com/IrisShaders/Iris) [1.6.11] by coderbot, IMS212, Justsnoopy30, FoundationGames
+- [DeathLog](https://modrinth.com/mod/deathlog) [0.3.2+1.20] by glisco
+- [Sodium Extra](https://modrinth.com/mod/sodium-extra) [0.5.1+mc1.20.1-build.112] by FlashyReese
+- Armorful [2.0.2+1.20] by mineblock11, seymourimadeit, Draylar
+- [Restart Server](https://modrinth.com/mod/restart-server) [1.2.0+mc1.19.x-1.20.x] by Steveplays28
+- JamLib [0.6.1+1.20.x] by Jamalam
+- [SuperMartijn642's Config Lib](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) [1.1.8+a] by SuperMartijn642
+- [Slimy Floor](pouille.me) [1.20-1.2.8] by Pouille
+- [Biome Particle Weather](https://www.curseforge.com/minecraft/mc-mods/biome-particle-weather) [4.1.0] by shadowmaster435
+- [Mod Menu](https://modrinth.com/mod/modmenu) [7.2.2] by Prospector, haykam821, TerraformersMC
+- [Fabric Seasons](https://www.curseforge.com/minecraft/mc-mods/fabric-seasons) [2.3+1.20] by D4rkness_King
+- [YUNG's Better Dungeons](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons-fabric) [1.20-Fabric-4.0.3] by YUNGNICKYOUNG, Acarii
+- [Held Item Tooltips](https://github.com/Fuzss/helditemtooltips) [8.0.0] by Fuzs
+- [Runtime Resource Pack](https://github.com/Devan-Kerman/RRP#readme) [0.8.1] by HalfOf2
+- [Snow Under Trees](https://mineblock11.dev/) [2.0.0+1.20] by DeadlyMC, bl4ckscor3, mineblock11
+- [Simple RPC](https://www.curseforge.com/minecraft/mc-mods/simple-discord-rpc) [3.2.4] by HypherionMC
+- [Charmonium](https://svenhjol.github.io/Charm) [6.0.7] by svenhjol
+- Nvidium [0.2.5-beta] by Cortex
+- [Sodium](https://github.com/CaffeineMC/sodium-fabric) [0.5.3] by @jellysquid3
+- [SuperMartijn642's Core Lib](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib) [1.1.16] by SuperMartijn642
+- [Animatica](https://github.com/FoundationGames/Animatica) [0.6+1.20] by FoundationGames
+- Bad Packets [0.4.3] by deirn
+- [BetterF3](https://modrinth.com/mod/betterf3) [7.0.2] by cominixo, TreyRuffy
+- [Formations](https://legacy.curseforge.com/minecraft/mc-mods/formations) [1.0.2] by SuperMartijn642
+- [Fabric Waystones](https://www.curseforge.com/minecraft/mc-mods/fabric-waystones) [3.3.2+mc1.20.1] by LordDeatHunter
+- Skin Restorer [1.2.4] by Lionarius
+- Sounds [0.5.0+1.20.1] by IMB11 (mineblock11)
+- [Entity Texture Features](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric) [5.2.1] by Traben
+- [Respite Creators](https://github.com/Flomik10002/RespiteCreatorsFabric) [1.2.0] by Flomik
+- [Block Runner](https://github.com/Fuzss/blockrunner) [8.0.3] by Fuzs
+- [Toggleable Item Frames](https://www.curseforge.com/minecraft/mc-mods/toggle-item-frames) [4.1.0-1.20.1] by Iamaprogrammer
+- [YUNG's Better Nether Fortresses](https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses-fabric) [1.20-Fabric-2.0.5] by YUNGNICKYOUNG, Acarii
+- [Iceberg](https://anthonyhilyard.com/) [1.1.18] by Grend
+- [Let Me Despawn](https://frikinjay.com/) [1.2.0] by frikinjay
+- [Better Fabric Console](https://github.com/jpenilla/better-fabric-console) [1.1.6] by jmp
+- [MidnightLib](https://www.midnightdust.eu/) [1.4.1] by Motschen, TeamMidnightDust
+- [Styled Chat](https://pb4.eu) [2.2.3+1.20.1] by Patbox
+- [Nether's Delight](https://discord.gg/eRdBB86Nr7) [1.0.0] by JustinPlayzz, StevenPlayzz, Umpaz, SoyTutta
+- [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets-fabric) [3.7.1] by Emi, C4
+- [NotEnoughAnimations](https://modrinth.com/mod/not-enough-animations) [1.7.0] by tr7zw
+- [Highlighter](https://anthonyhilyard.com/) [1.1.6] by Grend
+- [Create: Bells & Whistles](https://modrinth.com/mod/bellsandwhistles) [0.4.5] by sudolev
+- [Carpet Extra](https://github.com/gnembon/carpet-extra) [1.4.115] by gnembon, DeadlyMC, ImUrX, 2No2Name, ...
+- [Sit](https://curseforge.com/minecraft/mc-mods/sit-fabric) [1.20-24] by bl4ckscor3
+- [Bridging Mod](https://github.com/CloudG360/BridgingMod) [2.2.0+1.20.1.fabric] by CG360
+- [Bushier Flowers](https://www.curseforge.com/minecraft/mc-mods/bushier-flowers) [0.0.3-1.20.1] by Pandarix
+- [Bobby](https://modrinth.com/mod/bobby) [5.0.1] by johni0702
+- [You've Goat to be kidding me](https://www.curseforge.com/minecraft/mc-mods/goated) [1.20-1.3.4] by Mehvahdjukaar, Plantkillable
+- [Immersive Melodies](https://www.curseforge.com/minecraft/mc-mods/ImmersiveMelodies) [0.1.0+1.20.1] by Luke100000
+- Connectivity Mod [1.20.1-4.9] by Someaddons
+- [Create: Structures](https://modrinth.com/datapack/create-structures) [1.1.0] by FusionSwarly
+- leaky Mod [1.20.1-1.6] by 
+- [Ledger](https://quiltservertools.github.io/Ledger/latest/) [1.2.8] by Potatoboy9999
+- [Sleep Tight](https://www.curseforge.com/minecraft/mc-mods/sleep_tight) [1.20-1.1.16] by Mehvahdjukaar, Plantkillable
+- [Smarter Farmers](https://www.curseforge.com/minecraft/mc-mods/smarterfarmers) [1.20-1.8.0] by Mehvahdjukaar
+- Pockets [1.2.0] by Apace
+- [YUNG's Better End Island](https://www.curseforge.com/minecraft/mc-mods/yungs-better-end-island-fabric) [1.20-Fabric-2.0.5] by YUNGNICKYOUNG, Acarii
+- [Grass Overhaul](https://www.curseforge.com/minecraft/mc-mods/grass-overhaul) [23.06.09] by ElocinDev, Luna Pixel Studios
+- [Drip Sounds](https://github.com/PieKing1215/DripSounds-Fabric) [1.19-0.3.2] by PieKing1215
+- [Architectury](https://architectury.github.io/architectury-documentations/) [9.1.12] by shedaniel
+- [ModernFix](https://modrinth.com/mod/modernfix) [5.12.1+mc1.20.1] by embeddedt
+- [Villager Transportation](https://modrinth.com/datapack/villager-transportation) [1.1] by Jaffthry
+- [ToolTip Fix](https://www.curseforge.com/minecraft/mc-mods/tooltipfix) [1.1.1-1.20] by kyrptonaught
+- [YUNG's Extras](https://www.curseforge.com/minecraft/mc-mods/yungs-extras-fabric) [1.20-Fabric-4.0.3] by YUNGNICKYOUNG, Acarii
+- What Are They Up To [1.20.1-1.0.12] by Corosus
+- End's Delight [1.0.1] by FoggyHillside
+- Create Fabric Fixes [0.0.2+1.20.1] by skippyall
+- [Falling Leaves](https://www.curseforge.com/minecraft/mc-mods/falling-leaves-fabric) [1.15.4] by Fourmisain, BrekiTomasson, RandomMcSomethin
+- The Graveyard [2.9.1] by Finallion
+- NiftyCarts [3.0.0+1.20.1] by MennoMax, paul101, jmb19905
+- [Talk Bubbles](https://www.curseforge.com/minecraft/mc-mods/talkbubbles) [1.0.8] by Globox_Z
+- [BackTools](https://www.curseforge.com/minecraft/mc-mods/backtools) [1.20.1-2] by DanikingRD
+- [Display Case Mod](https://fabricmc.net/) [1.0.8] by ChappiePie
+- [Inventory Management](https://modrinth.com/mod/inventory-management) [1.3.1] by Roundaround
+- [YUNG's Better Jungle Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples-fabric) [1.20-Fabric-2.0.4] by YUNGNICKYOUNG, Tera
+- [Formations Nether](https://legacy.curseforge.com/minecraft/mc-mods/formations-nether) [1.0.3] by SuperMartijn642
+- [Paxi](https://www.curseforge.com/minecraft/mc-mods/paxi-fabric) [1.20-Fabric-4.0] by YUNGNICKYOUNG
+- [Thermoo](https://github.com/TheDeathlyCow/thermoo) [2.1.0] by TheDeathlyCow
+- [FerriteCore](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric) [6.0.1] by malte0811
+- [Roughly Enough Professions](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-professions-rep) [2.0.2] by Mrbysco, ShyNieke
+- Linkart [5.3.0-1.20.2] by vini2003, Martmists, melontini
+- [Emotecraft](https://kosmx.gitbook.io/emotecraft/) [2.2.7-b.build.50] by KosmX
+- [Fabric Seasons: Delight Compat](https://www.curseforge.com/minecraft/mc-mods/fabric-seasons-delight-compat) [1.0-1.3.9] by D4rkness_King
+- [Companion](https://www.curseforge.com/minecraft/mc-mods/companion-fabric) [5.1.0] by Snownee
+- Charm of Undying [6.4.5+1.20.1] by Illusive Soulworks
+- [Easy Anvils](https://github.com/Fuzss/easyanvils) [8.0.1] by Fuzs
+- [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) [2.25] by Ivan Molodetskikh (YaLTeR)
+- [Forge Config API Port](https://github.com/Fuzss/forgeconfigapiport) [8.0.0] by Fuzs
+- [Carpet Mod](https://github.com/gnembon/fabric-carpet) [1.4.112+v230608] by gnembon, ...
+- [More Axolotl Variants API](https://discord.gg/NvwhXq493P) [1.1.3] by AkashiiKun, KxmischesDomi
+- [Better Combat](https://github.com/ZsoltMolnarrr/BetterCombat) [1.8.3+1.20.1] by Daedelus
+- Farmer's Respite [2.3.4] by StevenPlayzz, JustinPlayzz, Umpaz, HoboJoe, SoyTutta, MrSterner
+- [Winterly](https://modrinth.com/mod/winterly) [0.9.3+1.20] by PinkGoosik, VioletSomik
+- [Repurposed Structures](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures) [7.1.11+1.20.1-fabric] by TelepathicGrunt
+- [More Totems](https://www.curseforge.com/minecraft/mc-mods/more-totems-of-undying) [2.16.0] by Hyper_Pigeon
+- [Easy Authentication Mod](https://github.com/NikitaCartes/EasyAuth) [3.0.19] by NikitaCartes, samo_lego
+- [Arcane Lanterns](https://github.com/Fuzss/arcanelanterns) [8.0.0] by Playelectro, Fuzs
+- [Just Better Recipes](https://www.curseforge.com/minecraft/mc-mods/just-better-recipes) [1.0.3
+] by sashiro
+- [YUNG's Better Desert Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples-fabric) [1.20-Fabric-3.0.3] by YUNGNICKYOUNG, Tera
+- [Ender Zoology](https://github.com/Fuzss/enderzoology) [8.0.1] by Fuzs
+- cupboard [1.20.1-2.2] by Someaddon
+- [Rechiseled: Create](https://www.curseforge.com/minecraft/mc-mods/rechiseled) [1.0.1] by SuperMartijn642
+- [Show Me Your Skin!](https://enjarai.nl/) [1.6.11+1.20] by enjarai
+- [Player Animator](kosmx.dev) [1.0.2-rc1+1.20] by KosmX  
+- [Moog's Nether Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures) [1.0.0-1.19.4-fabric] by FinnDog
+- [Resourcefulconfig](https://resourcefulbees.com) [2.1.2] by ThatGravyBoat
+- [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric) [0.2.0+alpha.11.0] by RelativityMC, ishland
+- [FPS Monitor](https://www.curseforge.com/minecraft/mc-mods/barista) [1.20-1.1.2-Fabric] by Ewy
+- [Fusion](https://www.curseforge.com/minecraft/mc-mods/rechiseled) [1.1.0+c] by SuperMartijn642
+- [Corn Delight](https://legacy.curseforge.com/minecraft/mc-mods/corn-delight-fabric) [1.0.4] by KreloX (Author), sz0999312 (Original Author), yuriscat (Artist)
+- [3d-Skin-Layers](https://modrinth.com/mod/3dskinlayers) [1.6.2] by tr7zw
+- Cave Dust [1.4.1] by LizIsTired
+- [ClickThrough](https://www.curseforge.com/minecraft/mc-mods/clickthrough) [1.20-fabric0.83.0-0.4.1] by Giselbaer
+- [Formations Overworld](https://legacy.curseforge.com/minecraft/mc-mods/formations-overworld) [1.0.2] by SuperMartijn642
+- [Highlight](https://teamresourceful.com) [2.0.1] by ThatGravyBoat
+- Player Events [2.4.5] by ByMartrixx
+- [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics) [2.2.0] by SameButDifferent, Zero_DSRS_VX, Drigonis, Crispytwig, Irishjevil, Foquito Azul
+- [Wakes](https://modrinth.com/mod/wakes) [0.2.2] by Goby56
+- [MmmMmmMmmMmm](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm) [1.20-1.8.13] by Mehvahdjukaar, Bonusboni, Gooigipunch, Plantkillable
+- [Plenty Plates](https://github.com/Fuzss/plentyplates) [8.0.0] by Fuzs
+- [Universal Graves](https://pb4.eu) [3.0.0+1.20.1] by Patbox
+- Particle Tweaks [1.1.3-Fabric+1.20.1-unstable] by Lunade
+- [Fabrishot](https://github.com/ramidzkh/fabrishot#readme) [1.10.1] by ramidzkh
+- [Leaves Be Gone](https://github.com/Fuzss/leavesbegone) [8.0.0] by Fuzs
+- [Cull Less Leaves](https://isxander.dev) [1.3.0] by isXander
+- [No Telemetry](https://github.com/kb-1000/no-telemetry) [1.8.0
+] by kb1000
+- Vein Mining [1.3.0+1.20.1] by Illusive Soulworks
+- [Friends&Foes - Flowery Mooblooms](https://github.com/Faboslav/friends-and-foes-flowery-mooblooms) [2.0.1] by Faboslav
+- [Create Crafts & Additions](https://github.com/mrh0/createaddition) [NONE] by MRH0
+- [YUNG's Better Ocean Monuments](https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments-fabric) [1.20-Fabric-3.0.4] by YUNGNICKYOUNG, Tera
+- [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) [12.0.0.3] by Jaredlll08
+- [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) [12.0.684] by shedaniel
+- [Hoes Are Scythes](https://fabricmc.net/) [1.2-1.20.1] by Taylor
+- [Ultris: Boss Expansion](https://modrinth.com/datapack/ultris) [5.6.9c] by LimeSplatus
+- [Tiny Skeletons](https://github.com/Fuzss/tinyskeletons) [8.0.1] by Fuzs
+- [More Culling](https://github.com/fxmorin/moreculling) [1.20.4-0.22.0] by FX - PR0CESS
+- Tectonic [2.2] by Apollo
+- [Better Tridents](https://github.com/Fuzss/bettertridents) [8.0.1] by Fuzs
+- [Macaw's Lights and Lamps](https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps) [1.0.6] by SketchMacaw
+- [Friends&Foes](https://github.com/Faboslav/friends-and-foes) [2.0.7] by Faboslav
+- Create Slice & Dice [3.0.0] by possible_triangle
+- [Macaw's Trapdoors](https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors) [1.1.2] by SketchMacaw
+- [Potion Cauldron](https://github.com/maxoduke/Potion-Cauldron) [1.0.1+mc1.20] by Maxoduke
+- [Boat Item View Fabric](https://www.curseforge.com/minecraft/mc-mods/boat-item-view) [0.0.5] by 50ap5ud5, Treblero
+- [Universal Enchants](https://github.com/Fuzss/universalenchants) [8.0.0] by Fuzs
+- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) [1.20.1-1.3.1] by Sonic Ether, vlad2305m, Max Henkel
+- [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) [1.20-2.7.25] by MehVahdJukaar, Plantkillable
+- [Incendium](https://www.stardustlabs.net/) [5.3.4] by Stardust Labs
+- [CompleteConfig](https://github.com/Lortseam/completeconfig) [2.5.0] by Lortseam
+- [Rechiseled](https://www.curseforge.com/minecraft/mc-mods/rechiseled) [1.1.5+b] by SuperMartijn642
+- Mineblock's Repeated Utilities [0.4.0+1.20] by mineblock11
+- [Enhanced Block Entities](https://github.com/FoundationGames/EnhancedBlockEntities) [0.9+1.20] by FoundationGames
+- [More Culling Extra](https://github.com/fxmorin/MoreCullingExtra) [1.1-1.20.1] by FX - PR0CESS
+- [Indium](https://modrinth.com/mod/indium) [1.0.27+mc1.20.1] by comp500
+- Create Diesel Generators [2.1.3] by MrSterner
+- [Show Me What You Got](https://www.curseforge.com/minecraft/mc-mods/show-me-what-you-got) [1.1.1] by Apace
+- [Explorify](https://modrinth.com/datapack/explorify) [1.3.0-mc1.20] by bebebea_loste
+- [Connectible Chains](https://github.com/legoatoom/ConnectibleChains) [2.2.1+1.20.1] by legoatoom, Qendolin
+- [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) [1.1.2+fabric.dbc156f] by Spottedleaf
+- [Immersive Thunder](https://github.com/LeahPy/ImmersiveThunder) [1.20.1+1.2.2] by LeahPy
+- cAn i MiNe thIS bLOCk? [1.4.0] by shedaniel
+- [lazy-language-loader](https://github.com/ChachyDev/lazy-language-loader) [0.3.3] by ChachyDev
+- [YetAnotherConfigLib](https://isxander.dev) [3.2.1+1.20] by isXander
+- [Explorer's Compass](https://www.curseforge.com/minecraft/mc-mods/explorers-compass) [1.20.1-2.2.3-fabric] by ChaosTheDude
+- Obscure API [16] by Obscuria
+- [Beautify](https://www.curseforge.com/minecraft/mc-mods/beautify-refabricated) [1.1.0+1.20] by Suel_ki
+- [CTOV - Create: Structures](https://modrinth.com/mod/ctov-create-structures) [1.0] by ChoiceTheorem
+- [Philip`s Ruins](https://www.curseforge.com/minecraft/mc-mods/ruins) [1.20.1] by Philip
+- [CTOV - Villagers Plus Compat](https://modrinth.com/datapack/ctov-villagers-plus-compat) [2.0] by ChoiceTheorem
+- TAB [4.1.2] by NEZNAMY
+- [LazyDFU](https://github.com/astei/lazydfu) [0.1.3] by tuxed
+- [Cultural Creators](https://github.com/Flomik10002/CulturalCreatorsFabric) [1.0.0] by Flomik
+- Monsters in the Closet [1.0.3+1.20] by Minenash
+- [Not Enough Recipe Book](https://www.curseforge.com/minecraft/mc-mods/notenoughrecipebook) [0.3] by SSKirillSS
+- [End Remastered](https://www.curseforge.com/minecraft/mc-mods/endremastered-fabric) [5.2.4] by jack_bagel Dev, maxmitchelson Dev, And Artist, gilvoisard Artist
+- [More Mob Variants](https://nyuppo.github.io/moremobvariants/) [1.2.2] by nyuppo
+- [Hang Glider](https://github.com/Fuzss/hangglider) [8.0.1] by gr8pefish, Fuzs
+- [Amecs](https://www.curseforge.com/minecraft/mc-mods/amecs) [1.3.10+mc.1.20.1] by Siphalor
+- [Chefs Delight](https://www.redstonegames.com.br) [1.0.3-fabric-1.20.1] by Redstone Games
+- [Bountiful](https://www.curseforge.com/minecraft/mc-mods/bountiful-fabric) [6.0.3+1.20.1] by Ejektaflex
+- [Biome Makeover](https://biomemakeover.laserknights.com) [1.20.1-1.11.4] by LASER KNIGHTS
+- More Axolotl Variants Mod [1.2.4] by AkashiiKun
+- [Noisium](https://modrinth.com/mod/noisium) [1.0.2+mc1.20.x] by Steveplays28
+- [Cultural Delights Fabric](https://fabricmc.net/) [0.14.11+1.20.1] by MrSterner
+- [Tidal Towns](https://modrinth.com/datapack/tidal-towns) [1.2] by joshieman06
+- [Moonlight](https://www.curseforge.com/minecraft/mc-mods/selene) [1.20-2.8.84] by MehVahdJukaar
+- [Blanket Client-tweaks](https://www.curseforge.com/minecraft/mc-mods/blanket) [1.1.4] by KosmX, FX - PR0CESS
+- [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns) [3.0.3] by NovaWostra, Walls17
+- Watson [1.15.2+1.20.1] by Annevdl29
+- [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist) [4.0.3] by Starfish Studios
+- [wthit](https://www.curseforge.com/minecraft/mc-mods/wthit) [8.5.0] by deirn, Nicholas "TehNut" Ignoffo, ProfMobius
+- [spark](https://spark.lucko.me/) [1.10.53] by Luck
+- [YUNG's Better Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-fabric) [1.20-Fabric-4.0.4] by YUNGNICKYOUNG
+- [Resourceful Lib](https://resourcefulbees.com) [2.1.20] by ThatGravyBoat, Epic_Oreo
+- [Villages&Pillages](https://www.curseforge.com/minecraft/mc-mods/villages-and-pillages) [1.0.0] by Faboslav
+- [Dynamic FPS](https://dapprgames.com/mods/) [3.3.3] by juliand665, LostLuma
+- [Falling Tree's](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees) [0.9] by The Panda Oliver/PandaMods
+- [Entity Model Features](https://www.curseforge.com/minecraft/mc-mods/entity-model-features) [1.2.3] by Traben
+- [Beacon Overhaul](https://www.curseforge.com/minecraft/mc-mods/beaconoverhaul) [1.8.4+1.20] by Chloe Dawn
+- [CTOV - Chef's delight Compat](https://modrinth.com/datapack/ctov-chefs-delight-compat) [2.0] by ChoiceTheorem
+- [Immersive Paintings](https://www.curseforge.com/minecraft/mc-mods/immersivePaintings) [0.6.7+1.20.1] by Luke100000
+- Nyf's Spiders [2.1.1] by Nyfaria
+- [Elytra Trims](https://modrinth.com/mod/elytra-trims) [1.4.5] by KikuGie
+- [Collective](https://serilum.com/mod/collective) [7.30] by Rick South
+- [Zoomify](https://isxander.dev) [2.11.2] by isXander
+- [Moog's Voyager Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures) [4.1.1-1.20-fabric] by FinnDog
+- [Guarding](https://twitter.com/TeamAbodeMC) [2.4.0] by Team Abode
+- [Kiwi Library](https://www.curseforge.com/minecraft/mc-mods/kiwi-fabric) [11.5.4] by Snownee
+- [Carry On](https://tschipp.ch/) [2.1.2.7] by Tschipp, Purplicious_Cow, cy4n
+- [Another Furniture](https://www.curseforge.com/minecraft/mc-mods/another-furniture) [1.20.1-3.0.1] by Starfish Studios
+- [Illager Invasion](https://github.com/Fuzss/illagerinvasion) [8.0.3] by Dricky, Safro, Zeckemith, Fuzs
+- [When Dungeons Arise: Seven Seas](https://legacy.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas) [1.0.2] by Aureljz, Zephyrusjz
+- [Memory Leak Fix](https://github.com/fxmorin/memoryleakfix) [1.1.5] by FX - PR0CESS
+- [Continuity](https://modrinth.com/mod/continuity) [3.0.0-beta.4+1.20.1] by PepperCode1
+- [Nullscape](https://www.stardustlabs.net/) [1.2.4] by Stardust Labs
+- [Visual Workbench](https://github.com/Fuzss/visualworkbench) [8.0.0] by Fuzs
+- [Bygone Nether](https://www.curseforge.com/minecraft/mc-mods/bygone-nether) [1.3.2] by Izofar
+- [CTOV - Farmer Delight Compat](https://modrinth.com/datapack/ctov-farmers-delight-compat) [2.1] by ChoiceTheorem
+- [The Bumblezone - Fabric](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone) [7.2.4+1.20.1-fabric] by TelepathicGrunt
+- [Snow! Real Magic!](https://www.curseforge.com/minecraft/mc-mods/snowrealmagic) [10.2.7] by Snownee
+- [Map Atlases](https://www.curseforge.com/minecraft/mc-mods/map-atlases) [2.6.0] by Pepperoni__Jabroni__
+- [Better Archeology](https://legacy.curseforge.com/minecraft/mc-mods/better-archeology) [1.1.2-1.20.1] by Pandarix, Dunk3ll1cht
+- [Carpeted](https://www.curseforge.com/minecraft/mc-mods/carpeted) [1.20-1.4] by Mehvahdjukaar
+- [Items Displayed](https://www.curseforge.com/minecraft/mc-mods/items-displayed) [1.2.1] by FREEDINNER
+- [YUNG's API](https://www.curseforge.com/minecraft/mc-mods/yungs-api-fabric) [1.20-Fabric-4.0.2] by YUNGNICKYOUNG
+- [Realistic Sleep](https://modrinth.com/mod/realisticsleep) [1.10.2+mc1.20-1.20.1] by Steveplays28
+- Create [0.5.1-d-build.5+mc1.20.1] by Fabricators of Create, Creators of Create
+- [Simple Voice Chat](https://modrepo.de/minecraft/voicechat/overview) [1.20.1-2.4.32] by Max Henkel
+- [Raised](https://yurisuika.dev) [3.1.1] by yurisuika
+- [Emojiful](https://github.com/InnovativeOnlineIndustries/Emojiful/issues) [4.2.0] by HorizonStudio
+- [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib) [0.16.3] by masa
+- Structure Essentials Mod [1.20.1-3.2] by Someaddons
+- [Plushables](https://www.seacroak.com/projects/plushables) [1.1.3] by Khazoda | June
+- Creeper Overhaul [3.0.1] by Artist/Creator - Joosh, Dev - ThatGravyBoat
+- [Bosses of Mass Destruction (Beta)](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction) [1.7.5-1.20.1] by Barribob
+- [Configured Defaults](https://github.com/Fuzss/configureddefaults) [8.0.1] by Fuzs
+- [Snowy Spirit](https://www.curseforge.com/minecraft/mc-mods/snowy-spirit) [1.20-3.0.6] by Mehvahdjukaar, Plantkillable
+- [GeckoLib 4](https://www.curseforge.com/minecraft/mc-mods/geckolib) [4.4] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin
+- [Tiny Item Animations](https://www.curseforge.com/minecraft/mc-mods/tiny-item-animations) [1.20-1.1] by Trivaxy
+- [Easy Magic](https://github.com/Fuzss/easymagic) [8.0.1] by Fuzs
+- [Dawn API](https://dawnteammc.github.io/) [5.0.0] by Hugman
+- oωo [0.11.2+1.20] by glisco, BasiqueEvangelist, Noaaan
+- [Genshin Instruments](https://www.curseforge.com/minecraft/mc-mods/genshin-instruments) [3.4] by Stav (IGN StavWasPlayZ)
+- [Liberty's Villagers](https://github.com/gitsh01/libertyvillagers) [2.0.0+fabric+1.20.1] by gitsh01
+- [Neruina](https://github.com/Bawnorton/Neruina) [1.3.0] by Bawnorton
+- Create Enchantment Industry [1.2.12] by MarbleGate, RaymondBlaze
+- [Horse Expert](https://github.com/Fuzss/horseexpert) [8.1.1] by Fuzs
+- [Prism](https://anthonyhilyard.com/) [1.0.5] by Grend
+- [Straw Statues](https://github.com/Fuzss/strawstatues) [8.0.2] by Fuzs
+- [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights) [2.3.2+1.20.1] by LambdAurora
+- [Extended Cogwheels](https://fabricmc.net/) [2.1.0-1.20.1-0.5.1.c-fabric] by Rabbitminers
+- Polymorph [0.49.1+1.20.1] by Illusive Soulworks
+- [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez) [1.4.20] by Globox_Z
+- Chat Heads [0.10.30] by dzwdz, Fourmisain
+- [Fabrication](https://unascribed.com/fabrication) [3.4.9+1.20] by unascribed, SFort
+- Utility Belt [1.3.6+1.20.1] by Jamalam
+- [Backpacked](https://mrcrayfish.com/mods?id=backpacked) [2.2.7] by MrCrayfish
+- [Every Compat](https://github.com/MehVahdJukaar/every_compat) [1.20-2.6.26] by MehVahdJukaar
+- Stendhal [1.4.1-1.20] by NebSpacefarer
+- [Visuality](https://modrinth.com/mod/visuality) [0.7.1+1.20] by PinkGoosik
+- [Nether Depths Upgrade](https://github.com/Scouter456/Nether_Depths_Upgrade) [fabric-3.1.1-1.20] by Scouter
+- RailOptimization [1.0] by FX - PROCESS, EasterGhost
+- [Hamsters](https://www.curseforge.com/minecraft/mc-mods/hamsters) [1.0.2-fabric] by Starfish Studios, Ninni, crispytwig
+- [CraterLib](https://modrinth.com/mod/craterlib) [1.1.1] by HypherionSA, Misha
+- [Effect Descriptions](https://github.com/Fuzss/effectdescriptions) [8.0.2] by Fuzs
+- [Deeper and Darker](https://kyanitemods.dev/) [1.2.5] by Kyanite Mods
+- [Moog's End Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures) [1.3-1.20-fabric] by FinnDog
+- [Farmer's Knives](https://www.curseforge.com/minecraft/mc-mods/farmers-knives) [3.0] by ianm1647
+- [NetherPortalFix](https://mods.twelveiterations.com/mc/netherportalfix) [13.0.1] by BlayTheNinth
+- [Villagers Plus](https://github.com/finallion/VillagersPlus_-FABRIC-) [3.1] by Finallion
+- [Pling](https://github.com/haykam821/Pling#readme) [1.8.0] by haykam821
+- [Frostiful](https://github.com/TheDeathlyCow/frostiful/wiki) [1.0.2] by TheDeathlyCow
+- [ChoiceTheorem's Overhauled Village](https://github.com/ChoiceTheorem/ChoiceTheorem-s-overhauled-village) [3.3.6] by ChoiceTheorem
+- [CTOV - Beautify Compat](https://modrinth.com/datapack/ctov-beautify-compat) [2.0] by ChoiceTheorem
+- [Expanded Delight](https://fabricmc.net/) [0.3.0.2] by ianm1647
+- [Entity View Distance](https://pb4.eu) [1.1.2+1.20] by Patbox
+- Create: Garnished [1.5.2-hotfix-1+1.20.1] by DakotaPride
+- [Searchables](https://minecraft.curseforge.com/projects/searchables) [1.0.2] by Jaredlll08
+- [WITS](https://www.curseforge.com/minecraft/mc-mods/wits) [1.1.0+1.20.1-fabric] by TelepathicGrunt
+- Recipe Book Delight [0.3.0-1.20] by melontini
+- Overweight Farming [1.20.1-2.0.3-fabric] by Binome, MrSterner
+- [Freecam (Modrinth Edition)](https://www.curseforge.com/minecraft/mc-mods/free-cam) [1.2.1+1.20] by hashalite
+- [Sparse Structures](https://modrinth.com/mod/sparsestructures) [2.1.2] by MaxenceDC (ign: Mythologique)
+- [Bottled Air](https://serilum.com/mod/bottled-air) [2.3] by Rick South
+- [Framework](https://mrcrayfish.com/mods?id=framework) [0.6.16] by MrCrayfish
+- Create Big Cannons [0.5.3.b-nightly-8a45d8e] by rbasamoyai
+- Patchouli [1.20.1-84-FABRIC] by Vazkii, williewillus
+- [Earth2Java](https://www.curseforge.com/minecraft/mc-mods/earth2java-fabric) [1.10.1] by Slexom
+- [MixinTrace](https://modrinth.com/mod/mixintrace) [1.1.1+1.17] by comp500
